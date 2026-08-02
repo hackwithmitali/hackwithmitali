@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi there, I'm Mitali Jain 
 
-<!--
-**hackwithmitali/hackwithmitali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science Engineering (Data Science & AI)
+I'm a passionate Computer Science student who enjoys learning new technologies, building practical projects, and improving my problem-solving skills.
+Currently, I'm exploring different domains of software development and continuously strengthening my programming fundamentals through projects and hands-on learning.
 
-Here are some ideas to get you started:
+-> Technical Skills
+- Python
+- C
+- Flask
+- SQL
+- Git & GitHub
+- HTML
+- Exploratory Data Analysis (Learning)
+- Machine Learning (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-> Currently Learning
+- Data Structures & Algorithms
+- Machine Learning
+- Exploratory Data Analysis
+
+ ->Featured Projects
+- QR Code Generator
+- RESTful Users API
+- File Upload REST API
+- Hangman Game
+- Stock Portfolio Tracker
+
+->Connect with Me
+-Email: mitalijain655@gmail.com 
+-LinkedIn: https://www.linkedin.com/in/mitali-jain-94878b33b/ 
+
